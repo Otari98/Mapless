@@ -1,0 +1,7 @@
+## Interface: 11200
+## Author: Spith
+## Title: Mapless
+## Notes: Disables map and minimap
+## Version: 1.0.0
+
+Mapless.lua
